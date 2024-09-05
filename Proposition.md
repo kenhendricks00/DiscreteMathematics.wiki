@@ -90,10 +90,10 @@ When statements p and q are propositions, **only one needs to be true for p ∨ 
 
 | p   | q   | p ∨ q |
 | --- | --- | ----- |
-| T   | T   | T     |
-| T   | F   | T     |
-| F   | T   | T     |
-| F   | F   | F     |
+| 0   | 0   | 0     |
+| 0   | 1   | 1     |
+| 1   | 0   | 1     |
+| 1   | 1   | 1     |
 
 ### Examples
 
