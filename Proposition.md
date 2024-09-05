@@ -42,8 +42,8 @@ negation of a proposition reverses the truth value of that proposition.
 
 | p   | ¬p  |
 | --- | --- |
-| T   | F   |
-| F   | T   |
+| 0   | 1   |
+| 1   | 0   |
 
 ### Examples
 
@@ -67,10 +67,10 @@ When statements p and q are propositions, **p ∧ q is only true when both p and
 
 | p   | q   | p ∧ q |
 | --- | --- | ----- |
-| T   | T   | T     |
-| T   | F   | F     |
-| F   | T   | F     |
-| F   | F   | F     |
+| 0   | 0   | 0     |
+| 0   | 1   | 0     |
+| 1   | 0   | 0     |
+| 1   | 1   | 1     |
 
 ### Examples
 
